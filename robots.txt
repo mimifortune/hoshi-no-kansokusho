@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hoshi.mimifortunejp.com/sitemap.xml
